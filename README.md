@@ -1,4 +1,4 @@
-#  Mis Gastos - Control Financiero Personal
+#  Mis Gastos - control financiero personal
 
 Una aplicación móvil moderna y elegante construida con **Flutter** para llevar un registro detallado de tus ingresos y gastos diarios de forma rápida, segura y local.
 
@@ -74,17 +74,6 @@ Asegúrate de tener instalado el [SDK de Flutter](https://docs.flutter.dev/get-s
     flutter run
     ```
 
----
-
-## 📸 C<img width="747" height="1600" alt="3" src="https://github.com/user-attachments/assets/597b79d3-ea78-48c2-a5bd-7910d7a11cae" />
-<img width="747" height="1600" alt="2" src="https://github.com/user-attachments/assets/4f139f4c-2272-4ce0-b31f-40ccd8ac22a9" />
-<img width="750" height="1600" alt="1" src="https://github.com/user-attachments/assets/905d2c77-3040-49f2-a57e-9437546c11e8" />
-apturas de Pantalla
-
-
-| Dashboard | Informes y Filtros |
-| :---: | :---: |
-| ![Dashboard](https://via.placeholder.com/250x500.png?text=Dashboard) | ![Informes](https://via.placeholder.com/250x500.png?text=Informes) |
 
 ---
 
