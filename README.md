@@ -1,10 +1,10 @@
-# 📱 Mis Gastos - Control Financiero Personal
+#  Mis Gastos - Control Financiero Personal
 
 Una aplicación móvil moderna y elegante construida con **Flutter** para llevar un registro detallado de tus ingresos y gastos diarios de forma rápida, segura y local.
 
 ---
 
-## ✨ Características Principales
+## Características Principales
 
 *   **Registro de Transacciones:** Agrega tus ingresos y egresos especificando monto, fecha, categoría y una descripción.
 *   **Dashboard Visual:** Resumen dinámico del balance general, total de ingresos y total de gastos actuales con un diseño adaptativo y libre de desbordamientos.
@@ -17,7 +17,7 @@ Una aplicación móvil moderna y elegante construida con **Flutter** para llevar
 
 ---
 
-## 🛠️ Stack Tecnológico
+## Stack tecnológico
 
 *   **Framework:** [Flutter](https://flutter.dev) (Dart)
 *   **Gestión de Estado:** [Flutter BLoC / Cubits](https://pub.dev/packages/flutter_bloc) para una lógica de negocio limpia y reactiva.
@@ -28,7 +28,7 @@ Una aplicación móvil moderna y elegante construida con **Flutter** para llevar
 
 ---
 
-## 📂 Estructura del Proyecto
+##  Estructura del proyecto
 
 El proyecto sigue una arquitectura por capas bien definida y modular:
 
@@ -48,7 +48,7 @@ lib/
 
 ---
 
-## 🚀 Instalación y Ejecución
+## Instalación y ejecución
 
 Sigue estos pasos para ejecutar el proyecto en tu entorno local:
 
@@ -76,9 +76,11 @@ Asegúrate de tener instalado el [SDK de Flutter](https://docs.flutter.dev/get-s
 
 ---
 
-## 📸 Capturas de Pantalla
+## 📸 C<img width="747" height="1600" alt="3" src="https://github.com/user-attachments/assets/597b79d3-ea78-48c2-a5bd-7910d7a11cae" />
+<img width="747" height="1600" alt="2" src="https://github.com/user-attachments/assets/4f139f4c-2272-4ce0-b31f-40ccd8ac22a9" />
+<img width="750" height="1600" alt="1" src="https://github.com/user-attachments/assets/905d2c77-3040-49f2-a57e-9437546c11e8" />
+apturas de Pantalla
 
-*(Próximamente puedes añadir aquí las capturas de la aplicación para hacer el README aún más atractivo)*
 
 | Dashboard | Informes y Filtros |
 | :---: | :---: |
@@ -86,6 +88,6 @@ Asegúrate de tener instalado el [SDK de Flutter](https://docs.flutter.dev/get-s
 
 ---
 
-## 📄 Licencia
+## Licencia
 
 Este proyecto está bajo la Licencia MIT. Consulta el archivo `LICENSE` para más detalles.
